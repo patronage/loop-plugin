@@ -1,0 +1,19 @@
+{
+  "name": "loop-plugin",
+  "owner": {
+    "name": "Patronage"
+  },
+  "description": "Patronage Loop plugins from Patronage.",
+  "plugins": [
+    {
+      "name": "patronage-loop",
+      "source": "./adapters/codex",
+      "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Patronage"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

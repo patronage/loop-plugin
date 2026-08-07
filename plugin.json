@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "patronage-loop",
+  "version": "0.1.0",
+  "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
+  "author": {
+    "name": "Patronage",
+    "url": "https://patronage.com"
+  },
+  "homepage": "https://www.patronage.com/loop",
+  "repository": "https://github.com/patronage/loop-plugin",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "automation",
+    "mcp"
+  ]
+}

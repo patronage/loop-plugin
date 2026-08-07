@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "patronage-loop": {
+      "type": "http",
+      "url": "https://loop.patronage.com/mcp",
+      "oauth": {
+        "clientId": "https://loop.patronage.com/oauth/codex-client-metadata.json"
+      }
+    }
+  }
+}

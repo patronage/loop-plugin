@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">Patronage Loop</title>
+  <rect width="256" height="256" rx="48" fill="#171717"/>
+  <path d="M68 81h67c35 0 57 18 57 47s-22 47-57 47H91v-31h44c14 0 23-6 23-16s-9-16-23-16H68V81Z" fill="#f4f1e8"/>
+  <circle cx="72" cy="175" r="20" fill="#deff70"/>
+</svg>
