@@ -17,4 +17,4 @@ Use the Patronage Loop MCP tools installed with this skill. Patronage Loop is pr
 
 Never ask the user to paste API keys or provider credentials into chat. Browser authentication and connection setup belong to Patronage Loop. Treat authorization, connection-required, pending-approval, and policy-denial results as product states; preserve their suggested next action instead of working around them.
 
-Use public support at https://loop.patronage.org/support. Report suspected security vulnerabilities through the private channel documented in the generated plugin's `SECURITY.md`, not through a public issue.
+Use public support at https://www.patronage.com/loop/support. Report suspected security vulnerabilities through the private channel documented in the generated plugin's `SECURITY.md`, not through a public issue.

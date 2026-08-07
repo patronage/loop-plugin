@@ -1,6 +1,6 @@
 {
   "name": "patronage-loop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
   "author": {
     "name": "Patronage",
@@ -28,8 +28,8 @@
       "Write"
     ],
     "websiteURL": "https://www.patronage.com/loop",
-    "privacyPolicyURL": "https://loop.patronage.org/privacy",
-    "termsOfServiceURL": "https://loop.patronage.org/terms",
+    "privacyPolicyURL": "https://www.patronage.com/loop/privacy",
+    "termsOfServiceURL": "https://www.patronage.com/loop/terms",
     "defaultPrompt": [
       "Show me the marketing projects available in Patronage Loop"
     ],

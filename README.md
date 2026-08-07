@@ -2,7 +2,7 @@
 
 Project-scoped marketing operations through Patronage Loop's remote MCP server.
 
-Installing this plugin configures the portable Patronage Loop skill and the remote Patronage Loop MCP endpoint together. Browser authentication is handled by Patronage Loop; never paste API keys into an agent conversation.
+Installing this plugin configures the portable Patronage Loop skill and the remote Patronage Loop MCP endpoint together. Browser authentication is handled by Patronage Loop; never paste API keys into an agent conversation. No bundled `.plugin` file is required.
 
 ## Install in an Agent Plugins client
 
@@ -10,9 +10,11 @@ Install the repository root, `https://github.com/patronage/loop-plugin`, in a cl
 
 ## Install in Codex CLI or Desktop
 
-Until Codex can authenticate the portable package directly, add `patronage/loop-plugin` as a marketplace and install `patronage-loop@loop-plugin`. Choose Connect or run:
+Add the Patronage marketplace, install the plugin, and start browser authentication:
 
 ```bash
+codex plugin marketplace add patronage/loop-plugin --ref main
+codex plugin add patronage-loop@loop-plugin
 codex mcp login patronage-loop
 ```
 
@@ -27,16 +29,28 @@ codex mcp login patronage-loop
 
 `codex mcp logout patronage-loop` clears local OAuth credentials but does not revoke the Loop Agent Connection.
 
-## Claude and Cursor compatibility
+## Install in Claude Code
 
-In Claude Code, add `patronage/loop-plugin` as a marketplace and install `patronage-loop@loop-plugin`. In Cursor, add this repository as a private or team marketplace and install Patronage Loop from the marketplace. These host-native manifests are compatibility shims over the same skill and MCP endpoint. Restart the host after installation.
+Add the Patronage marketplace, install the plugin, and start browser authentication:
+
+```bash
+claude plugin marketplace add patronage/loop-plugin
+claude plugin install patronage-loop@loop-plugin
+claude mcp login plugin:patronage-loop:patronage-loop
+```
+
+Restart Claude Code if the plugin does not become available immediately.
+
+## Cursor compatibility
+
+In Cursor, add this repository as a marketplace and install Patronage Loop. The host-native manifests are compatibility shims over the same skill and MCP endpoint. Restart Cursor after installation.
 
 This repository is generated release output. Source changes are managed by Patronage and synchronized through a verified release process. Use [Issues](https://github.com/patronage/loop-plugin/issues) for bugs and feature requests. Public pull requests are not accepted.
 
 - [Product](https://www.patronage.com/loop)
-- [Privacy](https://loop.patronage.org/privacy)
-- [Terms](https://loop.patronage.org/terms)
-- [Support](https://loop.patronage.org/support)
+- [Privacy](https://www.patronage.com/loop/privacy)
+- [Terms](https://www.patronage.com/loop/terms)
+- [Support](https://www.patronage.com/loop/support)
 - [Security](SECURITY.md)
 
 Licensed under the MIT License.

@@ -1,8 +1,7 @@
 # Changelog
 
-## 0.1.0 — 2026-08-06
+## 0.1.1 — 2026-08-07
 
-- Initial Patronage Loop plugin release.
-- Publishes an Agent Plugins 1.0.0 portable core alongside Codex, Claude, and Cursor compatibility shims.
-- Installs the portable Patronage Loop skill and remote MCP endpoint as one product.
-- Configures Codex CLI and Desktop with an explicit Patronage-published CIMD identity and ephemeral loopback callback.
+- Use the canonical Patronage marketing, privacy, terms, and support pages on www.patronage.com.
+- Use one marketing and legal surface for every host listing.
+- Keep the Patronage Loop application, MCP, and OAuth endpoints on loop.patronage.com.

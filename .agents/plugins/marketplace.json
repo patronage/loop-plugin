@@ -9,7 +9,7 @@
       "name": "patronage-loop",
       "source": "./adapters/codex",
       "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Patronage"
       },
