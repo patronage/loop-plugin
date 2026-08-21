@@ -3,6 +3,11 @@
     "patronage-loop": {
       "type": "http",
       "url": "https://loop.patronage.com/mcp",
+      "scopes": [
+        "offline_access",
+        "loop:read",
+        "loop:execute"
+      ],
       "oauth": {
         "clientId": "https://loop.patronage.com/oauth/codex-client-metadata.json"
       }

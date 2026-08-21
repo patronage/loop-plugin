@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "patronage-loop": {
+      "url": "https://loop.patronage.com/mcp",
+      "auth": {
+        "CLIENT_ID": "https://loop.patronage.com/oauth/cursor-client-metadata.json"
+      }
+    }
+  }
+}

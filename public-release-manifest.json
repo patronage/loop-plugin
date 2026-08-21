@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "product": "Patronage Loop",
-  "version": "0.1.1",
-  "tag": "v0.1.1",
+  "version": "0.1.2",
+  "tag": "v0.1.2",
   "publicRepository": "github.com/patronage/loop-plugin",
   "source": {
-    "commit": "946253b11f88576afde3475544678b8b63dd09d2"
+    "commit": "16ef7a14aa30dfeddba60ede54c2553d354ee50e"
   },
   "repositoryPolicy": {
     "issues": "enabled",
@@ -18,39 +18,43 @@
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
-      "sha256": "c11305932c64c0c55119c16b7c4c5f98ff447e57ff8b220f4f8f5a885f6a71cc"
+      "sha256": "b4c399d29f5f51bef2e2a3a1b76147b51c41fa9b775e3957b15734b0de2bbc8e"
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "64e73191c5cf92f6458b99f869a4b0190832fc956933b90a4ac2785d7390f0db"
+      "sha256": "fac0575a4cdb8b17a04cca1ad44125fa11de78bde6c85161b16b2d4483e40ece"
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "0530b918a967b6e9e662dc1d1fce3be542fe232d23ed1e6c17bd9de1ae4995f7"
+      "sha256": "cb05f5f236cefb52fcb3acebac13a6b0aaf47091ad46f8fcf528077a9b7db821"
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "d6df4f0066a629d0bb2fffad880a05c0dbbcff62d93344270eb8ebdf668674f2"
+      "sha256": "4286ee30e46ef139d4584566f12103113cb4c0a77e47e3d7e6e7c0f936e1f3fa"
+    },
+    {
+      "path": ".cursor-mcp.json",
+      "sha256": "bfdd6bf0a4e0b2571da2120ccb7ff6cd81d039e177b24e25bdc069908192f698"
     },
     {
       "path": ".cursor-plugin/marketplace.json",
-      "sha256": "64e73191c5cf92f6458b99f869a4b0190832fc956933b90a4ac2785d7390f0db"
+      "sha256": "c2c0ce53b41627928b53c7ea36da23f59c356c9b03588f339258b370e2254bb8"
     },
     {
       "path": ".cursor-plugin/plugin.json",
-      "sha256": "3a943680da73fc8c40289225c2470ce09689679143900b677dc27d1582782fd3"
+      "sha256": "bd391623846224e23b2b2a789e54db81e862047e4472b4766ddc8e409e2cf24e"
     },
     {
       "path": ".mcp.json",
-      "sha256": "67d31ec814c7e6ccb835a2d1fd7e4386163ed3200e5bfde3397654890154065c"
+      "sha256": "d290195c9f6f4775f5ef7b0058db119bcb541c490cf8822c3c9097b9177fdece"
     },
     {
       "path": "adapters/codex/.codex-plugin/plugin.json",
-      "sha256": "d6df4f0066a629d0bb2fffad880a05c0dbbcff62d93344270eb8ebdf668674f2"
+      "sha256": "4286ee30e46ef139d4584566f12103113cb4c0a77e47e3d7e6e7c0f936e1f3fa"
     },
     {
       "path": "adapters/codex/.mcp.json",
-      "sha256": "67d31ec814c7e6ccb835a2d1fd7e4386163ed3200e5bfde3397654890154065c"
+      "sha256": "d290195c9f6f4775f5ef7b0058db119bcb541c490cf8822c3c9097b9177fdece"
     },
     {
       "path": "adapters/codex/assets/icon.svg",
@@ -61,12 +65,28 @@
       "sha256": "b93aba8e5008f0a699e4486b6f14d658ee0e1eb19dfa8b6594acac3eba4f0752"
     },
     {
+      "path": "adapters/cursor/.cursor-plugin/plugin.json",
+      "sha256": "efecffd8f24e982346bad33ea460f18c81aa74cc94b12f750b9e3c1e164c1c68"
+    },
+    {
+      "path": "adapters/cursor/assets/icon.svg",
+      "sha256": "2883f052f779180622332606fce966df931f4b1ef27cc2e2a221056b3d9e59a1"
+    },
+    {
+      "path": "adapters/cursor/mcp.json",
+      "sha256": "bfdd6bf0a4e0b2571da2120ccb7ff6cd81d039e177b24e25bdc069908192f698"
+    },
+    {
+      "path": "adapters/cursor/skills/patronage-loop/SKILL.md",
+      "sha256": "b93aba8e5008f0a699e4486b6f14d658ee0e1eb19dfa8b6594acac3eba4f0752"
+    },
+    {
       "path": "assets/icon.svg",
       "sha256": "2883f052f779180622332606fce966df931f4b1ef27cc2e2a221056b3d9e59a1"
     },
     {
       "path": "CHANGELOG.md",
-      "sha256": "4fe17cb970fa65b2faa7f810d0d2a735cc0ffb582e0fc68f707f5af255951971"
+      "sha256": "6f03620964bec329d96153e758ba13e87228b02db23a10bdc4cb2dc826eed004"
     },
     {
       "path": "LICENSE",
@@ -78,11 +98,11 @@
     },
     {
       "path": "plugin.json",
-      "sha256": "1dd16112d22c05d908773f97f8ba051e77ad5299ab5069caeba4b809814f6dbd"
+      "sha256": "9fe5d2d1cf7198976ce7593eb31f8772050c90805a150535a3bdaa85463aa976"
     },
     {
       "path": "README.md",
-      "sha256": "ae38495549fdf53f4f48f3a1d848fc902a7c2d03bb7525438e62e0ee0433309d"
+      "sha256": "c17b437bbf7ecc8b99e28b7f760239ccbd17cdbfa9c89f6dee0bcc8db37c80a0"
     },
     {
       "path": "SECURITY.md",

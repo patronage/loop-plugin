@@ -1,7 +1,7 @@
 # Changelog
 
-## 0.1.1 — 2026-08-07
+## 0.1.2 — 2026-08-20
 
-- Use the canonical Patronage marketing, privacy, terms, and support pages on www.patronage.com.
-- Use one marketing and legal surface for every host listing.
-- Keep the Patronage Loop application, MCP, and OAuth endpoints on loop.patronage.com.
+- Request only offline_access, loop:read, and loop:execute during initial Codex authorization.
+- Document Codex CLI 0.147.0 as the minimum supported release for standards-compliant OAuth issuer validation and post-login verification.
+- Add the reviewed Cursor OAuth companion and marketplace adapter for direct installation.
