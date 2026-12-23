@@ -1,6 +1,6 @@
 {
   "name": "patronage-loop",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
   "author": {
     "name": "Patronage",
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "Patronage Loop",
     "shortDescription": "Run project-scoped marketing operations through Patronage Loop",
-    "longDescription": "Patronage Loop connects Codex to Patronage's project-scoped marketing operations through a remote MCP server. Use it to inspect authorized marketing data and run governed workflows with browser-based authentication, project isolation, and approval-aware actions.",
+    "longDescription": "Patronage Loop connects Codex to Patronage's project-scoped marketing operations through a remote MCP server. Use it to inspect authorized marketing data and run governed workflows with browser-based authentication, project isolation, and each person's own ad-platform connections.",
     "developerName": "Patronage",
     "category": "Productivity",
     "capabilities": [

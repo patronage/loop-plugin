@@ -20,7 +20,7 @@ codex plugin add patronage-loop@loop-plugin
 codex mcp login patronage-loop
 ```
 
-Codex selects an available loopback callback port automatically. No global callback-port preference or setup script is required. The Codex adapter requests only `offline_access loop:read loop:execute` initially; Loop advertises its full capability catalog and returns exact `insufficient_scope` challenges when a later operation needs `loop:write` or `loop:admin`. The OAuth client is the Patronage-published profile `https://loop.patronage.com/oauth/codex-client-metadata.json`; it is not an OpenAI identity or endorsement.
+Codex selects an available loopback callback port automatically. No global callback-port preference or setup script is required. The Codex adapter requests only `offline_access` initially; Loop advertises its full capability catalog and returns exact `insufficient_scope` challenges when a later operation needs `loop:write` or `loop:admin`. The OAuth client is the Patronage-published profile `https://loop.patronage.com/oauth/codex-client-metadata.json`; it is not an OpenAI identity or endorsement.
 
 The browser success page confirms only that the OAuth callback reached Codex. Setup is complete only after `codex mcp list` reports OAuth for `patronage-loop` instead of `Not logged in`, and a new Codex task can call `projects_list` successfully.
 
@@ -28,7 +28,7 @@ For direct CLI setup instead of plugin installation:
 
 ```bash
 codex mcp add patronage-loop --url https://loop.patronage.com/mcp --oauth-client-id https://loop.patronage.com/oauth/codex-client-metadata.json
-codex mcp login patronage-loop --scopes offline_access,loop:read,loop:execute
+codex mcp login patronage-loop --scopes offline_access
 ```
 
 `codex mcp logout patronage-loop` clears local OAuth credentials but does not revoke the Loop Agent Connection.
