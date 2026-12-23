@@ -1,6 +1,6 @@
 {
   "name": "patronage-loop",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Project-scoped marketing operations through Patronage Loop's remote MCP server.",
   "author": {
     "name": "Patronage",
@@ -33,7 +33,7 @@
     "defaultPrompt": [
       "Show me the marketing projects available in Patronage Loop"
     ],
-    "brandColor": "#171717",
+    "brandColor": "#00BAEE",
     "composerIcon": "./assets/icon.svg",
     "logo": "./assets/icon.svg",
     "screenshots": []

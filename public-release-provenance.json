@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "source": {
-    "commit": "6b42ebb24459c540c8f485cbd974f2d5b5f03e3d"
+    "commit": "875fd6ec133fcc17473e717c99092d8ece75bfa6"
   },
   "generator": {
     "path": "scripts/loop-plugin-release/index.ts",
     "version": 1
   },
   "managedTree": {
-    "sha256": "d89bd5a659b5f79352a057736b07ea89e007cfbedd59910c3441037dd5743708",
+    "sha256": "ba3205d7ef1dfb2da80546048b3b7b6a5e69403ef53505abf0a5bfc238575305",
     "files": [
       {
         "path": ".agents/plugins/marketplace.json",
-        "sha256": "0343e78170e235df7ade4c13f17ff69930c463248a778a11ac6997bb1206e2b9"
+        "sha256": "c6c0a3635bcd4e3617297cef1edf83e10a015ccb584d2ef511748cef83dc4985"
       },
       {
         "path": ".claude-plugin/marketplace.json",
-        "sha256": "ed7ee962f60879c0fdff832d1162cb91797bcc3db45f8df66fe9ddd26e061e4c"
+        "sha256": "be955f8ee3d73dad3aa1394d491c8b27bdf960be6527ef2bd1756f6ceb70e737"
       },
       {
         "path": ".claude-plugin/plugin.json",
-        "sha256": "14867c71173d851339c45158f68afa54bc1413e1b2a4912f7e0155733d44eecd"
+        "sha256": "9bb17a0d59e81b1f65ef63fc5cc997a8b36a5bd2bea9d8452239ea2f538de6c8"
       },
       {
         "path": ".codex-plugin/plugin.json",
-        "sha256": "b3a14a5dff55f667d6e2a0ad87422406aa8eba68486c1bed81cdf1e6f1c185b4"
+        "sha256": "1c4b1de7f54ef307148d7bf22abef9bd6b562bb3a1e3d7a1f146cacedbb1414e"
       },
       {
         "path": ".cursor-mcp.json",
@@ -32,11 +32,11 @@
       },
       {
         "path": ".cursor-plugin/marketplace.json",
-        "sha256": "80482d5e33b802db3df2ccdf2fff8e051078bc6ddbd5f0a63923faa10d06dc59"
+        "sha256": "648b320ac1f647ff11e88bf628a82614c324cf72cba8b156041b27db6664074b"
       },
       {
         "path": ".cursor-plugin/plugin.json",
-        "sha256": "f531a302192c90e2e8354467b383ba8789c2fee7b8270117de8ea9f9f62c18c0"
+        "sha256": "5bef351dd48e9f6075d30de6cebff682c649e7fc01c4927b56e84f4a424d4c11"
       },
       {
         "path": ".mcp.json",
@@ -44,7 +44,7 @@
       },
       {
         "path": "adapters/codex/.codex-plugin/plugin.json",
-        "sha256": "b3a14a5dff55f667d6e2a0ad87422406aa8eba68486c1bed81cdf1e6f1c185b4"
+        "sha256": "1c4b1de7f54ef307148d7bf22abef9bd6b562bb3a1e3d7a1f146cacedbb1414e"
       },
       {
         "path": "adapters/codex/.mcp.json",
@@ -52,7 +52,7 @@
       },
       {
         "path": "adapters/codex/assets/icon.svg",
-        "sha256": "2883f052f779180622332606fce966df931f4b1ef27cc2e2a221056b3d9e59a1"
+        "sha256": "a12f8854f54a7c28babd4afe73797021a47319a5bd8cf0e5cdce7eacf6fd3b70"
       },
       {
         "path": "adapters/codex/skills/patronage-loop/SKILL.md",
@@ -60,11 +60,11 @@
       },
       {
         "path": "adapters/cursor/.cursor-plugin/plugin.json",
-        "sha256": "0c9d8760ea4e3b774c5f87aad45d76319b453e7dcbdccb0e097cf735cc1b10b7"
+        "sha256": "1ff279c0e4dcbc941f8eb83543ab896eab8d2705ac5277b9fb8cc99c82740485"
       },
       {
         "path": "adapters/cursor/assets/icon.svg",
-        "sha256": "2883f052f779180622332606fce966df931f4b1ef27cc2e2a221056b3d9e59a1"
+        "sha256": "a12f8854f54a7c28babd4afe73797021a47319a5bd8cf0e5cdce7eacf6fd3b70"
       },
       {
         "path": "adapters/cursor/mcp.json",
@@ -76,11 +76,11 @@
       },
       {
         "path": "assets/icon.svg",
-        "sha256": "2883f052f779180622332606fce966df931f4b1ef27cc2e2a221056b3d9e59a1"
+        "sha256": "a12f8854f54a7c28babd4afe73797021a47319a5bd8cf0e5cdce7eacf6fd3b70"
       },
       {
         "path": "CHANGELOG.md",
-        "sha256": "6b88c178549dd2a13facb314f9548363cf92e08580f97f44b21bca9078a20ccf"
+        "sha256": "c3143f13293867c5bfdcf7a4c89a2e2ea679338fa605ee7c258bc97dd45d6633"
       },
       {
         "path": "LICENSE",
@@ -92,11 +92,11 @@
       },
       {
         "path": "plugin.json",
-        "sha256": "e0ad17e9da2129e04f6fde2c20bc726e93e2b56e2de2d8827e309ea250f6b33c"
+        "sha256": "679aca4361d0f33a9d456ddd2261c1c067f72e4566098f805c3bdefcfb859c7d"
       },
       {
         "path": "public-release-manifest.json",
-        "sha256": "8db3eeda86cac0ec9d1e78bf486fe4adcd14c71bf6a739be4c4cf2e1f8aacbab"
+        "sha256": "5764be0d6a922040b28c432843a0c9514cf5776ca830284d85e9173e5097fd94"
       },
       {
         "path": "README.md",
